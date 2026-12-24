@@ -1,7 +1,7 @@
 {
   "redirects": [
     {
-      "source": "/guide",
+      "source": "/",
       "destination": "https://github.com/ax-stalker/nyandarua_magazine/releases/download/v1/NYANDARUA.IN.PROGRESS.MAGAZINE._compressed.pdf",
       "permanent": false
     }
